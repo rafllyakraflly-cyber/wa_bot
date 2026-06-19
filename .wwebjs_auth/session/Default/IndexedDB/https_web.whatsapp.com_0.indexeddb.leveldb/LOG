@@ -1,0 +1,31 @@
+2026/06/19-13:41:31.623 a04 Reusing MANIFEST C:\raflly jys\bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/06/19-13:41:31.624 a04 Recovering log #27
+2026/06/19-13:41:31.691 a04 Reusing old log C:\raflly jys\bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000027.log 
+2026/06/19-13:41:36.175 7f48 Level-0 table #32: started
+2026/06/19-13:41:36.197 7f48 Level-0 table #32: 1177080 bytes OK
+2026/06/19-13:41:36.199 7f48 Delete type=0 #27
+2026/06/19-13:41:36.203 7f48 Compacting 1@1 + 1@2 files
+2026/06/19-13:41:36.251 7f48 Generated table #33@1: 37638 keys, 2206257 bytes
+2026/06/19-13:41:36.257 7f48 Generated table #34@1: 3156 keys, 167100 bytes
+2026/06/19-13:41:36.258 7f48 Compacted 1@1 + 1@2 files => 2373357 bytes
+2026/06/19-13:41:36.259 7f48 compacted to: files[ 0 0 2 0 0 0 0 ]
+2026/06/19-13:41:36.259 7f48 Delete type=2 #29
+2026/06/19-13:41:36.259 7f48 Delete type=2 #32
+2026/06/19-13:41:36.454 7f48 Level-0 table #36: started
+2026/06/19-13:41:36.475 7f48 Level-0 table #36: 1268309 bytes OK
+2026/06/19-13:41:36.476 7f48 Delete type=0 #31
+2026/06/19-13:41:36.479 7f48 Compacting 1@1 + 1@2 files
+2026/06/19-13:41:36.530 7f48 Generated table #37@1: 50293 keys, 2209035 bytes
+2026/06/19-13:41:36.541 7f48 Generated table #38@1: 4872 keys, 727953 bytes
+2026/06/19-13:41:36.541 7f48 Compacted 1@1 + 1@2 files => 2936988 bytes
+2026/06/19-13:41:36.542 7f48 compacted to: files[ 0 0 3 0 0 0 0 ]
+2026/06/19-13:41:36.542 7f48 Delete type=2 #33
+2026/06/19-13:41:36.542 7f48 Delete type=2 #36
+2026/06/19-13:41:37.747 7f48 Level-0 table #40: started
+2026/06/19-13:41:37.775 7f48 Level-0 table #40: 946006 bytes OK
+2026/06/19-13:41:37.777 7f48 Delete type=0 #35
+2026/06/19-13:41:37.785 7f48 Compacting 1@1 + 2@2 files
+2026/06/19-13:41:37.843 7f48 Generated table #41@1: 44830 keys, 2204516 bytes
+2026/06/19-13:41:37.857 7f48 Generated table #42@1: 5119 keys, 537436 bytes
+2026/06/19-13:41:37.857 7f48 Compacted 1@1 + 2@2 files => 2741952 bytes
+2026/06/19-13:41:37.858 7f48 compacted to: files[ 0 0 3 0 0 0 0 ]
